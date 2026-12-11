@@ -1,0 +1,12 @@
+.env
+node_modules/
+dist/
+.venv/
+__pycache__/
+*.db
+deploy/certs/
+backend/dev-credentials.txt
+backend/dev.db
+.DS_Store
+.pytest_cache/
+backend/dev.db.*
